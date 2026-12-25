@@ -132,7 +132,7 @@ JavaScript-Learning/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+   https://github.com/tirtha-sarkar/JavaScript-Learning-Journey
    ```
 
 2. Open the project folder in Visual Studio Code.
